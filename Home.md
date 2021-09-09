@@ -3,4 +3,6 @@
 ### 维护组织架构
 [link](pages/org.md)
 
+[link2](org)
+
 ## 技术细节
