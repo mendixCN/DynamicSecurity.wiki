@@ -6,5 +6,11 @@
 [link](page)
 ### 维护菜单
 [link](menu)
+### 查看效果
+[[/images/11.png|ttt]]
 
 ## 技术细节
+### 组织架构实体
+[[/images/do.png|ttt]]
+### 动态权限实体
+[[/images/ds.png|ttt]]
